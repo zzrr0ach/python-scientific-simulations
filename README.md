@@ -1,4 +1,4 @@
-# ⚛️ Simulaciones Científicas y Algoritmos con Python
+# Simulaciones Científicas y Algoritmos con Python
 
 Un repositorio de código abierto dedicado a explorar y visualizar diversos fenómenos científicos, algoritmos fundamentales y conceptos de Inteligencia Artificial mediante simulaciones escritas en Python.
 
@@ -25,7 +25,7 @@ El objetivo es proporcionar un recurso práctico para estudiantes, educadores y 
 
 ---
 
-🤝 Contribuciones
+ Contribuciones
 
 ¡Las contribuciones son bienvenidas! Si deseas mejorar una simulación existente, añadir una nueva o corregir un bug, por favor sigue estos pasos:
 
